@@ -70,6 +70,8 @@ function nextQuestion() {
   }
 }
 
+nextButton.addEventListener("click", nextQuestion);
+
 function showScore() {
   questionElement.textContent = `You scored ${score} out of ${questions.length}!`;
   optionsElements.forEach(button => (button.style.display = "none"));
